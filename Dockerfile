@@ -1,4 +1,4 @@
-FROM eclipse-temurin:25@sha256:eb239215d8ac266fa3bee3a79b24274dcfb53ce7e762d24d2147685435b1aaec
+FROM eclipse-temurin:25@sha256:52caa0722fa695e3a66e032aaae9d3aac46662fdb8b63dfa81456050226eed75
 
 ARG JAR_FILE=target/*.jar
 COPY ${JAR_FILE} app.jar
