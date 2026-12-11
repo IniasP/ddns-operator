@@ -6,7 +6,9 @@
   "packageRules": [
     {
       "description": "JOSDK, its Spring Boot starter, fabric8 and Spring Boot are version-locked to each other; upgrade them together.",
-      "matchManagers": ["maven"],
+      "matchManagers": [
+        "maven"
+      ],
       "matchPackageNames": [
         "org.springframework.boot:**",
         "io.javaoperatorsdk:**",
@@ -14,6 +16,22 @@
       ],
       "groupName": "JOSDK / fabric8 / Spring Boot",
       "separateMajorMinor": false
+    },
+    {
+      "description": "Automerge Docker digest-only updates after checks pass",
+      "matchManagers": [
+        "dockerfile"
+      ],
+      "matchUpdateTypes": [
+        "digest"
+      ],
+      "matchPackageNames": [
+        "eclipse-temurin"
+      ],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": true,
+      "minimumReleaseAge": "3 days"
     }
   ],
   "customManagers": [
