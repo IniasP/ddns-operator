@@ -4,7 +4,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.2.0</version>
+        <version>4.2.1</version>
         <relativePath />
     </parent>
     <groupId>eu.inias</groupId>
@@ -34,8 +34,8 @@
         <java.version>25</java.version>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
-        <josdk-spring-boot-starter.version>6.8.0</josdk-spring-boot-starter.version>
-        <josdk.version>5.7.0</josdk.version>
+        <josdk-spring-boot-starter.version>6.8.1</josdk-spring-boot-starter.version>
+        <josdk.version>5.7.1</josdk.version>
         <fabric8-client.version>8.0.0</fabric8-client.version>
     </properties>
 
